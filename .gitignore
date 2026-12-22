@@ -1,0 +1,12 @@
+# Compilation
+build/
+out/
+cmake-build-*/
+
+# Éditeurs
+.vs/
+.vscode/
+.idea/
+
+# Meilleur score, écrit à côté de l'exécutable
+save.txt
